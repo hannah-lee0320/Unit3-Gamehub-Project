@@ -9,7 +9,6 @@ body{
     background: var(--bg);
     color: #c2cbe6;
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-
 }
 .top, main{
     max-width: 960px;
